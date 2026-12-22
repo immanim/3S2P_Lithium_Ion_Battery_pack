@@ -52,10 +52,9 @@ Protection functions depend on the specific BMS model and its configuration.
 
 Add photographs of:
 
-- Battery pack assembly
-- Cell connections
+- Final Battery pack assembly
 - BMS protection board
-- Final battery pack
+- Cell connections
 
 🎯 Skills Developed
 
